@@ -1,0 +1,38 @@
+{
+  "appTitle": "waracle_flutter_tech_test",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "cakeListTitle": "🎂CakeItApp🍰",
+  "@cakeListTitle": {
+    "description": "The title of the cake list screen"
+  },
+  "failedToFetchCakes": "Failed to fetch cakes",
+  "@failedToFetchCakes": {
+    "description": "Error message when cakes could not be loaded"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Label for the retry button"
+  },
+  "noCakesFound": "No cakes found",
+  "@noCakesFound": {
+    "description": "Message displayed when the cake list is empty"
+  },
+  "settingsTitle": "Settings",
+  "@settingsTitle": {
+    "description": "The title of the settings screen"
+  },
+  "systemTheme": "System Theme",
+  "@systemTheme": {
+    "description": "Label for the system theme mode"
+  },
+  "lightTheme": "Light Theme",
+  "@lightTheme": {
+    "description": "Label for the light theme mode"
+  },
+  "darkTheme": "Dark Theme",
+  "@darkTheme": {
+    "description": "Label for the dark theme mode"
+  }
+}
